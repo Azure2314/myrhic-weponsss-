@@ -1,0 +1,7 @@
+
+name: ElementalMythics
+version: 1.0.0
+main: com.adc.elementalmythics.ElementalMythics
+api-version: '1.21'
+author: ADC
+description: A collection of powerful elemental mythic weapons.
